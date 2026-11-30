@@ -20,7 +20,7 @@ dependencies:
     sdk: flutter
 
   # BLoC for state management in demo screens
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
 
   # SVG support
   flutter_svg: ^2.2.3
